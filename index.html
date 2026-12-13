@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MDHTech 임직원 학습센터 | DAINEDU</title>
+<meta name="description" content="MDHTech 임직원을 위한 스페인어 학습센터 — 기초 스페인어 문법, ECO A1, Verbos 360, 여행 스페인어 회화">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23122b4a'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --ink:#14213a; --ink-2:#4a5670; --ink-3:#7c869b;
+    --bg:#f4f6fa; --card:#ffffff; --line:#e3e7ef;
+    --navy:#122b4a;
+    --blue:#2f6fed; --orange:#f28a1e; --purple:#7a4fd6; --green:#1fa463;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* top bar */
+  .top{background:var(--navy);color:#fff}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.01em}
+  .brand-mark{width:34px;height:34px;border-radius:9px;background:#fff;color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:17px}
+  .brand small{display:block;font-weight:500;font-size:12px;color:#b9c6dc;letter-spacing:.02em}
+  .top nav{display:flex;gap:6px}
+  .top nav a{font-size:14px;color:#d7e0ef;padding:8px 12px;border-radius:8px}
+  .top nav a:hover{background:rgba(255,255,255,.08);color:#fff}
+
+  /* hero */
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,#1d4170 60%,#245089 100%);color:#fff;padding:64px 0 120px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-80px;width:460px;height:460px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.10),rgba(255,255,255,0) 70%)}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#cfe0ff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:6px 12px;border-radius:999px}
+  .hero h1{font-size:clamp(30px,4.4vw,46px);line-height:1.25;font-weight:800;letter-spacing:-.025em;margin:18px 0 14px}
+  .hero h1 em{font-style:normal;color:#ffd08a}
+  .hero p{font-size:17px;color:#d3ddee;max-width:620px}
+  .dots{display:flex;gap:8px;margin-top:26px}
+  .dots span{width:10px;height:10px;border-radius:50%}
+
+  /* section */
+  main{margin-top:-72px;position:relative;z-index:2;padding-bottom:40px}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:0 0 18px}
+  .sec-head h2{font-size:22px;font-weight:800;letter-spacing:-.02em}
+  .sec-head .sub{font-size:14px;color:var(--ink-3)}
+  .panel{background:var(--card);border-radius:20px;box-shadow:0 10px 40px rgba(20,33,58,.10);padding:28px}
+  .panel .sec-head h2{color:var(--ink)}
+
+  /* cards */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .course{--c:var(--blue);position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;padding:24px 24px 20px;background:#fff;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;overflow:hidden}
+  .course::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c)}
+  .course:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(20,33,58,.10);border-color:color-mix(in srgb,var(--c) 40%,var(--line))}
+  .course:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+  .c-top{display:flex;align-items:center;gap:14px}
+  .num{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:18px;color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff)}
+  .c-title{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.3}
+  .c-en{font-size:13px;color:var(--ink-3);font-weight:500}
+  .c-desc{color:var(--ink-2);font-size:15px;margin:14px 0 14px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+  .tag{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:#f1f3f8;color:var(--ink-2)}
+  .tag.lv{background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c)}
+  .go{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px dashed var(--line);font-weight:700;font-size:15px;color:var(--c)}
+  .go .arrow{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;transition:transform .18s ease}
+  .course:hover .arrow{transform:translateX(4px)}
+  .c-blue{--c:var(--blue)} .c-orange{--c:var(--orange)} .c-purple{--c:var(--purple)} .c-green{--c:var(--green)}
+
+  /* roadmap */
+  .road{margin-top:28px}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;position:relative}
+  .step{position:relative;padding:0 14px;text-align:center}
+  .step:not(:last-child)::after{content:"";position:absolute;top:22px;left:calc(50% + 28px);right:calc(-50% + 28px);height:2px;background:var(--line)}
+  .step .b{width:44px;height:44px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--c)}
+  .step strong{display:block;font-size:15px;letter-spacing:-.01em}
+  .step span{display:block;font-size:13px;color:var(--ink-3);margin-top:2px}
+  .step a:hover strong{text-decoration:underline}
+
+  /* tips */
+  .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+  .tip{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+  .tip h3{font-size:15px;font-weight:800;margin-bottom:6px}
+  .tip p{font-size:14px;color:var(--ink-2)}
+  .tip .ic{font-size:22px;margin-bottom:8px}
+
+  footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 0 40px;color:var(--ink-3);font-size:13.5px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  footer b{color:var(--ink-2)}
+  footer a:hover{color:var(--ink)}
+
+  @media (max-width:860px){
+    .grid{grid-template-columns:1fr}
+    .tips{grid-template-columns:1fr}
+    .steps{grid-template-columns:repeat(2,1fr);row-gap:22px}
+    .step:nth-child(2)::after{display:none}
+    .top nav{display:none}
+  }
+  @media (max-width:520px){
+    .wrap{padding:0 16px}
+    .panel{padding:20px 16px}
+    .hero{padding:44px 0 104px}
+    .sec-head{flex-direction:column;align-items:flex-start;gap:2px}
+    .steps{grid-template-columns:1fr}
+    .step::after{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <span class="brand-mark">M</span>
+      <span>MDHTech 임직원 학습센터<small>with DAINEDU</small></span>
+    </a>
+    <nav aria-label="바로가기">
+      <a href="#spanish">스페인어</a>
+      <a href="#roadmap">학습 순서</a>
+      <a href="#contact">문의</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">🇪🇸 Español para MDHTech</span>
+    <h1>MDHTech 임직원을 위한<br><em>스페인어 학습센터</em></h1>
+    <p>문법 기초부터 동사 변화, 교재 학습, 출장·여행 회화까지. 아래 메뉴를 누르면 각 학습 사이트로 바로 이동합니다.</p>
+    <div class="dots" aria-hidden="true">
+      <span style="background:var(--blue)"></span><span style="background:var(--orange)"></span><span style="background:var(--purple)"></span><span style="background:var(--green)"></span>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="panel" id="spanish" aria-labelledby="sp-title">
+    <div class="sec-head">
+      <h2 id="sp-title">스페인어 학습 메뉴</h2>
+      <span class="sub">카드를 누르면 새 탭에서 열립니다</span>
+    </div>
+
+    <div class="grid">
+      <a class="course c-blue" href="https://yalli2.github.io/dainedu_spanish_basic_grammar/" target="_blank" rel="noopener">
+        <div class="c-top">
+          <span class="num">01</span>
+          <div>
+            <div class="c-title">한국인을 위한 기초 스페인어 문법</div>
+            <div class="c-en">Gramática básica del español</div>
+          </div>
+        </div>
+        <p class="c-desc">발음과 알파벳부터 관사·명사·형용사, 기본 동사와 시제까지. 한국어 설명으로 스페인어의 뼈대를 차근차근 잡습니다.</p>
+        <div class="tags"><span class="tag lv">입문</span><span class="tag">서론 + 30장</span><span class="tag">한국어 해설</span></div>
+        <span class="go">기초 문법 시작하기 <span class="arrow">→</span></span>
+      </a>
+
+      <a class="course c-orange" href="https://yalli2.github.io/eco_a1/" target="_blank" rel="noopener">
+        <div class="c-top">
+          <span class="num">02</span>
+          <div>
+            <div class="c-title">ECO A1</div>
+            <div class="c-en">Curso de español · Nivel A1</div>
+          </div>
+        </div>
+        <p class="c-desc">유럽언어기준 A1 수준의 단원별 학습. 듣기·읽기·말하기·쓰기 활동과 연습문제로 실제 의사소통 능력을 키웁니다.</p>
+        <div class="tags"><span class="tag lv">A1</span><span class="tag">8개 단원</span><span class="tag">원어민 음성</span></div>
+        <span class="go">ECO A1 들어가기 <span class="arrow">→</span></span>
+      </a>
+
+      <a class="course c-purple" href="https://yalli2.github.io/spanish_verb/" target="_blank" rel="noopener">
+        <div class="c-top">
+          <span class="num">03</span>
+          <div>
+            <div class="c-title">Verbos 360</div>
+            <div class="c-en">스페인어 동사변화 트레이닝</div>
+          </div>
+        </div>
+        <p class="c-desc">규칙·불규칙 동사를 시제별로 반복 연습하는 동사변화 훈련장. 막히는 부분은 챗봇에게 바로 물어볼 수 있습니다.</p>
+        <div class="tags"><span class="tag lv">입문~중급</span><span class="tag">시제별 드릴</span><span class="tag">챗봇</span></div>
+        <span class="go">동사 연습하기 <span class="arrow">→</span></span>
+      </a>
+
+      <a class="course c-green" href="https://yalli2.github.io/travel_spanish/" target="_blank" rel="noopener">
+        <div class="c-top">
+          <span class="num">04</span>
+          <div>
+            <div class="c-title">여행 스페인어 회화</div>
+            <div class="c-en">Pasaporte ¡Vámonos!</div>
+          </div>
+        </div>
+        <p class="c-desc">공항·호텔·식당·교통·쇼핑 등 출장과 여행에서 바로 쓰는 상황별 표현. 따라 말하기와 녹음 연습으로 입에 붙입니다.</p>
+        <div class="tags"><span class="tag lv">실전 회화</span><span class="tag">상황별 표현</span><span class="tag">말하기 연습</span></div>
+        <span class="go">여행 회화 시작하기 <span class="arrow">→</span></span>
+      </a>
+    </div>
+
+    <div class="road" id="roadmap">
+      <div class="sec-head"><h2>추천 학습 순서</h2><span class="sub">처음이라면 이 순서로 시작해 보세요</span></div>
+      <div class="steps">
+        <div class="step" style="--c:var(--blue)"><a href="https://yalli2.github.io/dainedu_spanish_basic_grammar/" target="_blank" rel="noopener"><div class="b">1</div><strong>기초 문법</strong><span>문장 구조 이해</span></a></div>
+        <div class="step" style="--c:var(--purple)"><a href="https://yalli2.github.io/spanish_verb/" target="_blank" rel="noopener"><div class="b">2</div><strong>Verbos 360</strong><span>동사 변화 자동화</span></a></div>
+        <div class="step" style="--c:var(--orange)"><a href="https://yalli2.github.io/eco_a1/" target="_blank" rel="noopener"><div class="b">3</div><strong>ECO A1</strong><span>4기능 종합 학습</span></a></div>
+        <div class="step" style="--c:var(--green)"><a href="https://yalli2.github.io/travel_spanish/" target="_blank" rel="noopener"><div class="b">4</div><strong>여행 회화</strong><span>출장·현지 실전</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tips">
+    <div class="tip"><div class="ic">⏱️</div><h3>하루 15분이면 충분해요</h3><p>점심시간이나 퇴근 후 짧게라도 매일 한 단원씩 꾸준히 학습하는 것이 가장 효과적입니다.</p></div>
+    <div class="tip"><div class="ic">🔊</div><h3>소리 내어 따라 하세요</h3><p>원어민 음성을 듣고 바로 따라 말하면 발음과 듣기가 함께 좋아집니다. 이어폰을 준비해 주세요.</p></div>
+    <div class="tip"><div class="ic">📱</div><h3>PC·모바일 모두 가능</h3><p>모든 사이트는 휴대폰에서도 열립니다. 이 페이지를 즐겨찾기나 홈 화면에 추가해 두세요.</p></div>
+  </div>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div><b>DAINEDU</b> · 다인원격평생교육직업학원 · MDHTech 임직원 교육 프로그램</div>
+    <div>문의 <a href="mailto:admin@dainedu.net">admin@dainedu.net</a> · <a href="tel:0314290701">031-429-0701</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
