@@ -66,6 +66,12 @@
   .go{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px dashed var(--line);font-weight:700;font-size:15px;color:var(--c)}
   .go .arrow{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;transition:transform .18s ease}
   .course:hover .arrow{transform:translateX(4px)}
+  .go2{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:14px;border-top:1px dashed var(--line)}
+  .go2 .go{margin-top:0;padding:10px 12px;border:1.5px solid color-mix(in srgb,var(--c) 30%,var(--line));border-radius:12px;border-top-style:solid;font-size:14px}
+  .go2 .go:hover{background:color-mix(in srgb,var(--c) 8%,#fff)}
+  .go2 .go:hover .arrow{transform:translateX(3px)}
+  .go2 .arrow{width:28px;height:28px;flex:none}
+  @media (max-width:520px){.go2{grid-template-columns:1fr}}
   .c-blue{--c:var(--blue)} .c-orange{--c:var(--orange)} .c-purple{--c:var(--purple)} .c-green{--c:var(--green)}
 
   /* roadmap */
@@ -182,7 +188,7 @@
         <span class="go">동사 연습하기 <span class="arrow">→</span></span>
       </a>
 
-      <a class="course c-green" href="https://yalli2.github.io/travel_spanish/" target="_blank" rel="noopener">
+      <div class="course c-green">
         <div class="c-top">
           <span class="num">04</span>
           <div>
@@ -190,10 +196,13 @@
             <div class="c-en">Pasaporte ¡Vámonos!</div>
           </div>
         </div>
-        <p class="c-desc">공항·호텔·식당·교통·쇼핑 등 출장과 여행에서 바로 쓰는 상황별 표현. 따라 말하기와 녹음 연습으로 입에 붙입니다.</p>
-        <div class="tags"><span class="tag lv">실전 회화</span><span class="tag">상황별 표현</span><span class="tag">말하기 연습</span></div>
-        <span class="go">여행 회화 시작하기 <span class="arrow">→</span></span>
-      </a>
+        <p class="c-desc">공항·호텔·식당·교통·쇼핑 등 출장과 여행에서 바로 쓰는 상황별 표현. 33강 동영상 강의로 배우고, 따라 말하기와 녹음 연습으로 입에 붙입니다.</p>
+        <div class="tags"><span class="tag lv">실전 회화</span><span class="tag">33강 동영상</span><span class="tag">말하기 연습</span></div>
+        <div class="go2">
+          <a class="go" href="https://yalli2.github.io/travel_spanish_class/" target="_blank" rel="noopener">▶ 동영상 강의 보기 <span class="arrow">→</span></a>
+          <a class="go" href="https://yalli2.github.io/travel_spanish/" target="_blank" rel="noopener">여행 회화 연습하기 <span class="arrow">→</span></a>
+        </div>
+      </div>
     </div>
 
     <div class="road" id="roadmap">
