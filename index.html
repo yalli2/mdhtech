@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MDHTech 임직원 학습센터 | DAINEDU</title>
-<meta name="description" content="MDHTech 임직원을 위한 스페인어 학습센터 — 기초 스페인어 문법, ECO A1, Verbos 360, 여행 스페인어 회화">
+<meta name="description" content="MDHTech 임직원 학습센터 — 스페인어(기초 문법, ECO A1, Verbos 360, 여행 회화)와 멕시코 현지 임직원을 위한 한국어(Coreano Básico)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23122b4a'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='white' font-family='Arial' font-weight='700'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
@@ -12,7 +12,7 @@
     --ink:#14213a; --ink-2:#4a5670; --ink-3:#7c869b;
     --bg:#f4f6fa; --card:#ffffff; --line:#e3e7ef;
     --navy:#122b4a;
-    --blue:#2f6fed; --orange:#f28a1e; --purple:#7a4fd6; --green:#1fa463;
+    --blue:#2f6fed; --orange:#f28a1e; --purple:#7a4fd6; --green:#1fa463; --red:#d6336c;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
@@ -72,6 +72,18 @@
   .go2 .go:hover .arrow{transform:translateX(3px)}
   .go2 .arrow{width:28px;height:28px;flex:none}
   @media (max-width:520px){.go2{grid-template-columns:1fr}}
+  .c-red{--c:var(--red)}
+  .sec2{margin-top:24px}
+  .kgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:18px}
+  .kinfo{border:1px solid var(--line);border-radius:16px;padding:22px 24px;background:linear-gradient(160deg,#fff 0%,#fdf2f6 100%)}
+  .kinfo h3{font-size:17px;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}
+  .kinfo .ko{font-size:13px;color:var(--ink-3);margin-bottom:14px}
+  .kinfo ul{list-style:none;display:grid;gap:10px}
+  .kinfo li{display:flex;gap:10px;font-size:14.5px;color:var(--ink-2)}
+  .kinfo li b{color:var(--ink)}
+  .kinfo li .ic{flex:none;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:#fff;border:1px solid var(--line);font-size:15px}
+  .flag{display:inline-flex;gap:4px;align-items:center;font-size:13px;font-weight:700;color:var(--red);background:#fdeef3;border-radius:999px;padding:4px 10px;margin-bottom:10px}
+  @media (max-width:860px){.kgrid{grid-template-columns:1fr}}
   .c-blue{--c:var(--blue)} .c-orange{--c:var(--orange)} .c-purple{--c:var(--purple)} .c-green{--c:var(--green)}
 
   /* roadmap */
@@ -124,6 +136,7 @@
     </a>
     <nav aria-label="바로가기">
       <a href="#spanish">스페인어</a>
+      <a href="#coreano">한국어</a>
       <a href="#roadmap">학습 순서</a>
       <a href="#contact">문의</a>
     </nav>
@@ -132,9 +145,9 @@
 
 <section class="hero">
   <div class="wrap">
-    <span class="eyebrow">🇪🇸 Español para MDHTech</span>
-    <h1>MDHTech 임직원을 위한<br><em>스페인어 학습센터</em></h1>
-    <p>문법 기초부터 동사 변화, 교재 학습, 출장·여행 회화까지. 아래 메뉴를 누르면 각 학습 사이트로 바로 이동합니다.</p>
+    <span class="eyebrow">🇪🇸 Español · 🇰🇷 Coreano para MDHTech</span>
+    <h1>MDHTech 임직원을 위한<br><em>외국어 학습센터</em></h1>
+    <p>한국 임직원을 위한 스페인어, 멕시코 현지 임직원을 위한 한국어까지. 아래 메뉴를 누르면 각 학습 사이트와 동영상 강의실로 바로 이동합니다.</p>
     <div class="dots" aria-hidden="true">
       <span style="background:var(--blue)"></span><span style="background:var(--orange)"></span><span style="background:var(--purple)"></span><span style="background:var(--green)"></span>
     </div>
@@ -215,6 +228,41 @@
         <div class="step" style="--c:var(--purple)"><a href="https://yalli2.github.io/spanish_verb/" target="_blank" rel="noopener"><div class="b">2</div><strong>Verbos 360</strong><span>동사 변화 자동화</span></a></div>
         <div class="step" style="--c:var(--orange)"><a href="https://yalli2.github.io/eco_a1/" target="_blank" rel="noopener"><div class="b">3</div><strong>ECO A1</strong><span>4기능 종합 학습</span></a></div>
         <div class="step" style="--c:var(--green)"><a href="https://yalli2.github.io/travel_spanish/" target="_blank" rel="noopener"><div class="b">4</div><strong>여행 회화</strong><span>출장·현지 실전</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel sec2" id="coreano" aria-labelledby="ko-title">
+    <div class="sec-head">
+      <h2 id="ko-title">한국어 학습 메뉴 <span style="font-weight:600;color:var(--ink-3);font-size:16px">· Coreano para el equipo de México</span></h2>
+      <span class="sub">멕시코 현지 임직원용 · 스페인어로 배우는 한국어</span>
+    </div>
+    <div class="kgrid">
+      <div class="course c-red">
+        <div class="c-top">
+          <span class="num">05</span>
+          <div>
+            <div class="c-title">Coreano Básico</div>
+            <div class="c-en">한국어 첫걸음 · para hispanohablantes</div>
+          </div>
+        </div>
+        <p class="c-desc">Curso de coreano desde cero, explicado en español: el hangul, la pronunciación, la lectura y la escritura, hasta tus primeras conversaciones con los compañeros coreanos.</p>
+        <div class="tags"><span class="tag lv">Nivel inicial</span><span class="tag">16 clases en video</span><span class="tag">Explicación en español</span></div>
+        <div class="go2">
+          <a class="go" href="https://yalli2.github.io/coreano_basico_class/" target="_blank" rel="noopener">▶ Ver las clases <span class="arrow">→</span></a>
+          <a class="go" href="https://yalli2.github.io/coreano_basico/" target="_blank" rel="noopener">Practicar <span class="arrow">→</span></a>
+        </div>
+      </div>
+      <div class="kinfo">
+        <span class="flag">🇲🇽 → 🇰🇷</span>
+        <h3>Para nuestros compañeros en México</h3>
+        <p class="ko">멕시코 현지 임직원이 한국 동료와 소통할 수 있도록 스페인어로 설명하는 한국어 기초 과정입니다.</p>
+        <ul>
+          <li><span class="ic">🔤</span><span><b>Parte 1–2</b> · El hangul: vocales, consonantes y cómo leer y escribir</span></li>
+          <li><span class="ic">💬</span><span><b>Parte 3–4</b> · Frases útiles, saludos y conversaciones del día a día</span></li>
+          <li><span class="ic">🎧</span><span>Escuchar, hablar, leer y escribir en cada lección</span></li>
+          <li><span class="ic">⏱️</span><span>Clases cortas de unos 7 minutos · celular o computadora</span></li>
+        </ul>
       </div>
     </div>
   </section>
